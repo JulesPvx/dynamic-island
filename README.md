@@ -1,40 +1,27 @@
-# Dynamic Island Issue Tracker
+# Dynamic Island
 
-This repository serves as the official issue tracker and community hub for the Dynamic Island Android application. It does not contain source code.
+A live island around the camera of your Android phone. It shows music, notifications, calls, navigation, downloads, timers, voice recordings, battery, Bluetooth devices, the flashlight, and which app uses the camera or the microphone.
 
-### Download
-From releases
+Android 8.0 or later. In English and French. The app is closed source: this repository is for downloads, bugs and ideas.
 
----
+## Install
 
-### Bug Reports
-Before creating a new issue, please search the [Issues tab](https://github.com/JulesPvx/dynamic-island/issues) to ensure it has not already been reported. 
+1. Download `app-universal-release.apk` from the [latest release](https://github.com/JulesPvx/dynamic-island/releases/latest) and open it.
+2. Open the app and follow the steps. It needs:
+   - **Accessibility**, to draw the island and receive its touches.
+   - **Notification access**, to show messages, music, timers and recordings.
+3. If Android 13 or later blocks one of them, open the system settings of the app, tap ⋮, then **Allow restricted settings**.
 
-When reporting a bug, you must include:
-* Device model
-* Android version
-* Specific feature affected (e.g., Music Visualizer, Phone Calls)
-* Exact steps to reproduce the issue
+To update, install the new version over the old one. Your settings stay.
 
-[Open a Bug Report](https://github.com/JulesPvx/dynamic-island/issues/new?template=bug_report.yml)
+[Shizuku](https://shizuku.rikka.app) or root is optional. It adds a few features, like finding which app uses the camera or the microphone.
 
-### Feature Requests
-Submit requests for new integrations, features, or animations. Include detailed descriptions and visual mockups if applicable.
+## Scripts
 
-[Submit a Feature Request](https://github.com/JulesPvx/dynamic-island/issues/new?template=feature_request.yml)
+The app also runs Lua scripts, which add their own content to the island. Official ones are in [dynamic-island-plugins](https://github.com/JulesPvx/dynamic-island-plugins), and install from the app, in **More plugins**.
 
-### Discussions
-For general questions, setup assistance, or sharing configurations, use the discussions section rather than opening an issue.
+## Help
 
-[Join the Discussion](https://github.com/JulesPvx/dynamic-island/discussions)
-
----
-
-### Guidelines
-1. Keep interactions professional and respectful.
-2. Keep issues focused strictly on the application.
-3. Do not spam or duplicate issues.
-
----
-
-Developed by Jules.
+- [Report a bug](https://github.com/JulesPvx/dynamic-island/issues/new?template=bug_report.yml), with your phone model, your Android version and the steps to see it. [Search](https://github.com/JulesPvx/dynamic-island/issues) for it first.
+- [Suggest a feature](https://github.com/JulesPvx/dynamic-island/issues/new?template=feature_request.yml)
+- [Ask a question](https://github.com/JulesPvx/dynamic-island/discussions)
