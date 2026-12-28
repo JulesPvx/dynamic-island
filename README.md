@@ -4,6 +4,18 @@ A live island around the camera of your Android phone. It shows music, notificat
 
 Android 8.0 or later. In English and French. The app is closed source: this repository is for downloads, bugs and ideas.
 
+<p align="center">
+  <img src="images/island.gif" width="380" alt="The island shows a song, a message, a route, then a call">
+</p>
+
+| Timer | Voice recorder | Flashlight |
+| :---: | :---: | :---: |
+| ![A timer with its buttons](images/timer.png) | ![A recording with its buttons](images/recorder.png) | ![The brightness of the flashlight](images/flashlight.png) |
+
+| Downloads | Bluetooth | Battery |
+| :---: | :---: | :---: |
+| ![A download at 64%](images/download.png) | ![Headphones and their battery](images/headphones.png) | ![A phone that charges](images/charging.png) |
+
 ## Install
 
 1. Download `app-universal-release.apk` from the [latest release](https://github.com/JulesPvx/dynamic-island/releases/latest) and open it.
