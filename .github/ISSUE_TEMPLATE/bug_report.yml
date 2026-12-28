@@ -20,10 +20,25 @@ body:
     attributes:
       label: Android Version
       options:
+        - Android 17
+        - Android 16
+        - Android 15
         - Android 14
         - Android 13
         - Android 12
+        - Android 11
+        - Android 10
+        - Android 9
+        - Android 8
         - Other (please specify in description)
+    validations:
+      required: true
+  - type: input
+    id: app_version
+    attributes:
+      label: App Version
+      description: In the system settings, on the page of the app
+      placeholder: 2.10.0
     validations:
       required: true
   - type: dropdown
@@ -33,11 +48,23 @@ body:
       description: Which part of the Island is broken?
       options:
         - Notifications & Reply
-        - Music Visualizer
+        - Music Player
         - Phone Calls
-        - Privacy Indicators
-        - Bluetooth/Battery
-        - General UI/Animation
+        - Navigation
+        - Progress (downloads, transfers)
+        - Timer
+        - Voice Recorder
+        - Battery
+        - Bluetooth
+        - Flashlight
+        - Lock Screen
+        - Privacy Monitor
+        - Lua Scripts
+        - Connected Apps
+        - Quick Access
+        - Gestures, Display & Animations
+        - Settings & Permissions
+        - Other (please specify in description)
     validations:
       required: true
   - type: textarea
